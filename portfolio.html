@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portfolio</title>
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Tarun Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero">
+    <div class="hero-content">
+      <!-- Profile Photo -->
+      <img src="./tarun.jpg" alt="Konidena Tarun" class="profile-photo">
+
+      <!-- Name & Title -->
+      <div>
+        <h1 class="typing">Konidena Tarun</h1>
+        <div class="rank float">Full Stack Developer</div>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="cta-button">Hire Me</a>
+    </div>
+  </header>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend Development</h3>
+          <p>Mastering the art of user interfaces with React, Vue, and modern CSS. Creating experiences that feel as smooth as shadow movement.</p>
+          <div class="skill-level">
+            <div class="skill-progress" data-level="90"></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Java</h3>
+          <p>In Java, I focused on object-oriented programming (OOP), data structures, exception handling, and multithreading, along with practicing mini-projects.</p>
+          <div class="skill-level">
+            <div class="skill-progress" data-level="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>C++ / C</h3>
+          <p>I have learned C and C++, gaining strong fundamentals in programming, problem-solving, and object-oriented concepts. My skills include working with data structures, algorithms, and file handling, along with practical experience through mini-projects that enhanced my logical thinking and coding abilities.</p>
+          <div class="skill-level">
+            <div class="skill-progress" data-level="70"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">Local Hands</div>
+          <div class="project-content">
+            <p>LocalHands is designed to connect users with nearby skilled service providers in real-time. Whether someone urgently needs a plumber, electrician, maid, carpenter, or other services, this app helps locate available professionals in the user's current area and facilitates instant communication and booking.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">Netflix Clone</div>
+          <div class="project-content">
+            <p>A full-stack Netflix clone with user authentication, a powerful search feature, and a clean, responsive interface. This project demonstrates my ability to build a scalable and feature-rich web application from scratch.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Guild Contact</h2>
+      <div class="contact-content">
+        <p>Ready to form a party for your next digital raid? Let's connect and build something legendary together.</p>
+        <div class="contact-links">
+          <a href="mailto:konidenatarun@gmail.com" class="contact-link">📧 Email</a>
+          <a href="https://github.com/tarunkonidena" target="_blank" class="contact-link">💻 GitHub</a>
+          <a href="https://linkedin.com/in/tarunkonidena" target="_blank" class="contact-link">🔗 LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Level up notification -->
+  <div class="level-up" id="levelUp">SKILL LEVEL UP!</div>
+  <script src="./portfolio.js"></script>
+</body>
+</html>
